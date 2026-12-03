@@ -1,0 +1,10 @@
+
+# Archivos compilados
+build/
+*.class
+
+# Archivos temporales
+*.log
+.metadata/
+Thumbs.db
+.DS_Store
